@@ -1,0 +1,36 @@
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\bin\Debug\net8.0\DAL.deps.json
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\bin\Debug\net8.0\DAL.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\bin\Debug\net8.0\DAL.pdb
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\obj\Debug\net8.0\refint\DAL.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.pdb
+C:\Users\ITI\Desktop\Cafeteria_Management_System\DAL\obj\Debug\net8.0\ref\DAL.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\bin\Debug\net8.0\DAL.deps.json
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\bin\Debug\net8.0\DAL.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\bin\Debug\net8.0\DAL.pdb
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\obj\Debug\net8.0\refint\DAL.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\obj\Debug\net8.0\DAL.pdb
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\DAL\obj\Debug\net8.0\ref\DAL.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\bin\Debug\net8.0\DAL.deps.json
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\bin\Debug\net8.0\DAL.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\bin\Debug\net8.0\DAL.pdb
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\DAL.csproj.AssemblyReference.cache
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\DAL.AssemblyInfoInputs.cache
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\DAL.AssemblyInfo.cs
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\DAL.csproj.CoreCompileInputs.cache
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\DAL.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\refint\DAL.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\DAL.pdb
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\ref\DAL.dll

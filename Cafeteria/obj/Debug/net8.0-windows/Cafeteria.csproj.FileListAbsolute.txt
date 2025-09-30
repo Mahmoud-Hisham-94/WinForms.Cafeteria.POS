@@ -1,0 +1,219 @@
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.exe
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.deps.json
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.runtimeconfig.json
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.pdb
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Azure.Core.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Azure.Identity.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.ClientModel.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.Memory.Data.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\BLL.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\DAL.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\BLL.pdb
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\DAL.pdb
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.AssemblyReference.cache
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.CreateEditProduct.resources
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.Form1.resources
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.ManagerUI.resources
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.GenerateResource.cache
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.AssemblyInfoInputs.cache
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.AssemblyInfo.cs
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.CoreCompileInputs.cache
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.Up2Date
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\refint\Cafeteria.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.pdb
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.genruntimeconfig.cache
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\ref\Cafeteria.dll
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.Cashier.resources
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.Properties.Resources.resources
+C:\Users\ITI\Desktop\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.OrdersHistory.resources
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.exe
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.deps.json
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.runtimeconfig.json
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.pdb
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\BLL.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\DAL.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\BLL.pdb
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\bin\Debug\net8.0-windows\DAL.pdb
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.AssemblyReference.cache
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.Cashier.resources
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.CreateEditProduct.resources
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.Form1.resources
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.ManagerUI.resources
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.OrdersHistory.resources
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.Properties.Resources.resources
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.GenerateResource.cache
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.AssemblyInfoInputs.cache
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.AssemblyInfo.cs
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.CoreCompileInputs.cache
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.Up2Date
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\refint\Cafeteria.dll
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.pdb
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.genruntimeconfig.cache
+D:\ITI Labs\linq & entity framework\New folder\Cafeteria_Management_System (2)\Cafeteria_Management_System\Cafeteria\obj\Debug\net8.0-windows\ref\Cafeteria.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.exe
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.deps.json
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.runtimeconfig.json
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Cafeteria.pdb
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Azure.Core.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Azure.Identity.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Bcl.AsyncInterfaces.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Bcl.Cryptography.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Data.SqlClient.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Abstractions.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Caching.Memory.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Logging.Abstractions.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Options.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Extensions.Primitives.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Identity.Client.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Abstractions.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Logging.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.IdentityModel.Tokens.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\Microsoft.SqlServer.Server.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\System.ClientModel.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\System.Configuration.ConfigurationManager.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\System.Diagnostics.EventLog.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\System.IdentityModel.Tokens.Jwt.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\System.Memory.Data.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\System.Security.Cryptography.Pkcs.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\cs\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\de\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\es\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\fr\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\it\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\ja\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\ko\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\pl\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\pt-BR\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\ru\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\tr\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\zh-Hans\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\zh-Hant\Microsoft.Data.SqlClient.resources.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\runtimes\unix\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\Microsoft.Data.SqlClient.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Diagnostics.EventLog.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\runtimes\win\lib\net8.0\System.Security.Cryptography.Pkcs.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\BLL.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\DAL.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\BLL.pdb
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\bin\Debug\net8.0-windows\DAL.pdb
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.AssemblyReference.cache
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.Cashier.resources
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.CreateEditProduct.resources
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.Form1.resources
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.ManagerUI.resources
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.OrdersHistory.resources
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.Properties.Resources.resources
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.GenerateResource.cache
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.GeneratedMSBuildEditorConfig.editorconfig
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.AssemblyInfoInputs.cache
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.AssemblyInfo.cs
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.CoreCompileInputs.cache
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.csproj.Up2Date
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\refint\Cafeteria.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.pdb
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\Cafeteria.genruntimeconfig.cache
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\Cafeteria\obj\Debug\net8.0-windows\ref\Cafeteria.dll

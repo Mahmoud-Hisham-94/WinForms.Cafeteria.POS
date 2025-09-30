@@ -1,0 +1,520 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\cafeteria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7D4FF17-D8B5-47E3-933B-19F8AFBCF0FD}|DAL\\DAL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\dal\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7D4FF17-D8B5-47E3-933B-19F8AFBCF0FD}|DAL\\DAL.csproj|solutionrelative:dal\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\managers\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\managers\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\managerui.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\managerui.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\cafeteria\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\cashier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\managerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\managerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\cafeteria\\managerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\managerui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\createeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\createeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\cafeteria\\createeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\createeditproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\managers\\ordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\managers\\ordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\ordershistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\ordershistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\cafeteria\\ordershistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\ordershistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\managers\\orderitemmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\managers\\orderitemmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\entitieslist\\cartitemlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\entitieslist\\cartitemlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\entities\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\entities\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\cashier.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\cashier.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\createeditproduct.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\createeditproduct.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\entitieslist\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\entitieslist\\userlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\entitieslist\\orderlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\entitieslist\\orderlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\entitieslist\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\entitieslist\\productlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|solutionrelative:bll\\bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 12,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.resx",
+              "RelativeDocumentMoniker": "Cafeteria\\Form1.resx",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.resx",
+              "RelativeToolTip": "Cafeteria\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-09-30T23:09:20.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\Form1.Designer.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.Designer.cs",
+              "RelativeToolTip": "Cafeteria\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-30T23:02:45.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\Form1.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.cs [Design]",
+              "RelativeToolTip": "Cafeteria\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T22:06:31.817Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DBManager.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\DAL\\DBManager.cs",
+              "RelativeDocumentMoniker": "DAL\\DBManager.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\DAL\\DBManager.cs",
+              "RelativeToolTip": "DAL\\DBManager.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBQAAACmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T17:13:11.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductManager.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Managers\\ProductManager.cs",
+              "RelativeDocumentMoniker": "BLL\\Managers\\ProductManager.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Managers\\ProductManager.cs",
+              "RelativeToolTip": "BLL\\Managers\\ProductManager.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAADwv0MAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T17:51:26.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "BLL\\Entities\\User.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Entities\\User.cs",
+              "RelativeToolTip": "BLL\\Entities\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T17:45:53.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\Form1.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.cs",
+              "RelativeToolTip": "Cafeteria\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T22:43:00.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ManagerUI.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\ManagerUI.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\ManagerUI.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\ManagerUI.cs",
+              "RelativeToolTip": "Cafeteria\\ManagerUI.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T20:06:55.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Program.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\Program.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Program.cs",
+              "RelativeToolTip": "Cafeteria\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T19:37:00.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Cashier.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Cashier.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\Cashier.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Cashier.cs",
+              "RelativeToolTip": "Cafeteria\\Cashier.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAiwGcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T08:23:11.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Cashier.cs [Design]",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Cashier.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\Cashier.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\New folder\\Cafeteria_Management_System (2)\\Cafeteria_Management_System\\Cafeteria\\Cashier.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\New folder\\Cafeteria_Management_System (2)\\Cafeteria_Management_System\\Cafeteria\\Cashier.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T08:14:49.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ManagerUI.Designer.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\ManagerUI.Designer.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\ManagerUI.Designer.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\ManagerUI.Designer.cs",
+              "RelativeToolTip": "Cafeteria\\ManagerUI.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T22:06:50.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CreateEditProduct.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\CreateEditProduct.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\CreateEditProduct.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\CreateEditProduct.cs",
+              "RelativeToolTip": "Cafeteria\\CreateEditProduct.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAcwEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T20:12:17.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ManagerUI.cs [Design]",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\ManagerUI.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\ManagerUI.cs",
+              "ToolTip": "C:\\Users\\ITI\\Desktop\\Cafeteria_Management_System\\Cafeteria\\ManagerUI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T20:05:27.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CreateEditProduct.cs [Design]",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\CreateEditProduct.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\CreateEditProduct.cs",
+              "ToolTip": "C:\\Users\\ITI\\Desktop\\Cafeteria_Management_System\\Cafeteria\\CreateEditProduct.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T20:11:46.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderManager.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Managers\\OrderManager.cs",
+              "RelativeDocumentMoniker": "BLL\\Managers\\OrderManager.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Managers\\OrderManager.cs",
+              "RelativeToolTip": "BLL\\Managers\\OrderManager.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAmwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T19:59:14.131Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OrdersHistory.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\OrdersHistory.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\OrdersHistory.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\OrdersHistory.cs",
+              "RelativeToolTip": "Cafeteria\\OrdersHistory.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA0wBwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T07:32:07.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrdersHistory.cs [Design]",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\OrdersHistory.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\OrdersHistory.cs",
+              "ToolTip": "C:\\Users\\ITI\\Desktop\\Cafeteria_Management_System\\Cafeteria\\OrdersHistory.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T07:29:03.224Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderItemManager.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Managers\\OrderItemManager.cs",
+              "RelativeDocumentMoniker": "BLL\\Managers\\OrderItemManager.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Managers\\OrderItemManager.cs",
+              "RelativeToolTip": "BLL\\Managers\\OrderItemManager.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAUwBMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T13:41:55.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Entities\\CartItem.cs",
+              "RelativeDocumentMoniker": "BLL\\Entities\\CartItem.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Entities\\CartItem.cs",
+              "RelativeToolTip": "BLL\\Entities\\CartItem.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T09:05:46.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CartItemList.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\EntitiesList\\CartItemList.cs",
+              "RelativeDocumentMoniker": "BLL\\EntitiesList\\CartItemList.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\EntitiesList\\CartItemList.cs",
+              "RelativeToolTip": "BLL\\EntitiesList\\CartItemList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T09:06:41.592Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Entities\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "BLL\\Entities\\OrderDetail.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Entities\\OrderDetail.cs",
+              "RelativeToolTip": "BLL\\Entities\\OrderDetail.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADwvw4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-16T05:57:21.788Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "BLL\\Entities\\Product.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Entities\\Product.cs",
+              "RelativeToolTip": "BLL\\Entities\\Product.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T17:32:42.59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "BLL\\Entities\\Order.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\Entities\\Order.cs",
+              "RelativeToolTip": "BLL\\Entities\\Order.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T17:37:42.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Cashier.Designer.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Cashier.Designer.cs",
+              "RelativeDocumentMoniker": "Cafeteria\\Cashier.Designer.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Cashier.Designer.cs",
+              "RelativeToolTip": "Cafeteria\\Cashier.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-14T09:07:30.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CreateEditProduct.resx",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\CreateEditProduct.resx",
+              "RelativeDocumentMoniker": "Cafeteria\\CreateEditProduct.resx",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\CreateEditProduct.resx",
+              "RelativeToolTip": "Cafeteria\\CreateEditProduct.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-06-13T22:43:23.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserList.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\EntitiesList\\UserList.cs",
+              "RelativeDocumentMoniker": "BLL\\EntitiesList\\UserList.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\EntitiesList\\UserList.cs",
+              "RelativeToolTip": "BLL\\EntitiesList\\UserList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T17:49:13.039Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "OrderList.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\EntitiesList\\OrderList.cs",
+              "RelativeDocumentMoniker": "BLL\\EntitiesList\\OrderList.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\EntitiesList\\OrderList.cs",
+              "RelativeToolTip": "BLL\\EntitiesList\\OrderList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T17:48:54.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ProductList.cs",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\EntitiesList\\ProductList.cs",
+              "RelativeDocumentMoniker": "BLL\\EntitiesList\\ProductList.cs",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\EntitiesList\\ProductList.cs",
+              "RelativeToolTip": "BLL\\EntitiesList\\ProductList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-13T17:47:45.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BLL.csproj",
+              "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\BLL.csproj",
+              "RelativeDocumentMoniker": "BLL\\BLL.csproj",
+              "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\BLL\\BLL.csproj",
+              "RelativeToolTip": "BLL\\BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-06-13T17:31:35.31Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
