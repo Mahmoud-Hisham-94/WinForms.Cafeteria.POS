@@ -34,3 +34,4 @@ D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinFo
 D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\refint\DAL.dll
 D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\DAL.pdb
 D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\ref\DAL.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\DAL\obj\Debug\net8.0\DAL.sourcelink.json

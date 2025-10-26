@@ -43,3 +43,4 @@ D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinFo
 D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\BLL\obj\Debug\net8.0\refint\BLL.dll
 D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\BLL\obj\Debug\net8.0\BLL.pdb
 D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\BLL\obj\Debug\net8.0\ref\BLL.dll
+D:\ITI Labs\linq & entity framework\CafeteriaMS.Project\Cafeteria.POS.Repo\WinForms.Cafeteria.POS\BLL\obj\Debug\net8.0\BLL.sourcelink.json

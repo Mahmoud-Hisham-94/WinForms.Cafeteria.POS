@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F7D4FF17-D8B5-47E3-933B-19F8AFBCF0FD}|DAL\\DAL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\dal\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7D4FF17-D8B5-47E3-933B-19F8AFBCF0FD}|DAL\\DAL.csproj|solutionrelative:dal\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -21,10 +25,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\cafeteria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E2D91A0D-030B-441D-BC41-AACF4F3C5ECE}|Cafeteria\\Cafeteria.csproj|solutionrelative:cafeteria\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F7D4FF17-D8B5-47E3-933B-19F8AFBCF0FD}|DAL\\DAL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\dal\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F7D4FF17-D8B5-47E3-933B-19F8AFBCF0FD}|DAL\\DAL.csproj|solutionrelative:dal\\dbmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{051844D8-A812-42C2-8D63-DDAACF343CFA}|BLL\\BLL.csproj|d:\\iti labs\\linq \u0026 entity framework\\cafeteriams.project\\cafeteria.pos.repo\\winforms.cafeteria.pos\\bll\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -130,7 +130,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 12,
+          "SelectedChildIndex": 9,
           "Children": [
             {
               "$type": "Bookmark",
@@ -158,7 +158,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Form1.resx",
               "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.resx",
               "RelativeDocumentMoniker": "Cafeteria\\Form1.resx",
@@ -169,7 +169,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "Cafeteria\\Form1.Designer.cs",
@@ -181,27 +181,27 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.cs",
               "RelativeDocumentMoniker": "Cafeteria\\Form1.cs",
               "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.cs [Design]",
               "RelativeToolTip": "Cafeteria\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-13T22:06:31.817Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2025-06-13T22:06:31.817Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 0,
               "Title": "DBManager.cs",
               "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\DAL\\DBManager.cs",
               "RelativeDocumentMoniker": "DAL\\DBManager.cs",
               "ToolTip": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\DAL\\DBManager.cs",
               "RelativeToolTip": "DAL\\DBManager.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAAwBQAAACmAAAAAAAAAA==",
+              "ViewState": "AgIAACEAAAAAAAAAAAAhwC0AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-13T17:13:11.854Z"
+              "WhenOpened": "2025-06-13T17:13:11.854Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -229,7 +229,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Form1.cs",
               "RelativeDocumentMoniker": "Cafeteria\\Form1.cs",
@@ -237,8 +237,7 @@
               "RelativeToolTip": "Cafeteria\\Form1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-06-13T22:43:00.079Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-06-13T22:43:00.079Z"
             },
             {
               "$type": "Document",
@@ -255,7 +254,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\ITI Labs\\linq \u0026 entity framework\\CafeteriaMS.Project\\Cafeteria.POS.Repo\\WinForms.Cafeteria.POS\\Cafeteria\\Program.cs",
               "RelativeDocumentMoniker": "Cafeteria\\Program.cs",
